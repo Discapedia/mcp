@@ -1,21 +1,13 @@
 {
   "name": "@discapedia/mcp",
-  "version": "1.0.0",
-  "description": "Discapedia MCP server — manage Discord server listings and ad campaigns from any MCP client.",
+  "version": "1.1.0",
+  "description": "Discapedia MCP server \u2014 manage Discord server listings and ad campaigns from any MCP client.",
   "type": "module",
-  "bin": { "discapedia-mcp": "server.ts" },
-  "scripts": { "start": "tsx server.ts" },
-  "repository": { "type": "git", "url": "https://github.com/Discapedia/mcp.git" },
-  "homepage": "https://github.com/Discapedia/mcp",
-  "keywords": ["discapedia", "discord", "mcp", "model-context-protocol", "ads"],
-  "license": "MIT",
-  "dependencies": {
-    "@discapedia/sdk": "github:Discapedia/sdk",
-    "@modelcontextprotocol/sdk": "^1.29.0",
-    "zod": "^3.24.0"
+  "bin": {
+    "discapedia-mcp": "server.ts"
   },
-  "devDependencies": {
-    "tsx": "^4.22.4",
-    "typescript": "^5.7.3"
-  }
+  "scripts": {
+    "start": "tsx server.ts"
+  },
+  "license": "MIT"
 }
