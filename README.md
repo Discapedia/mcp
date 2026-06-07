@@ -1,6 +1,6 @@
 # @discapedia/mcp
 
-MCP server for [Discapedia](https://diswork.15.204.158.166.sslip.io). Lets any MCP
+MCP server for [Discapedia](https://discapedia.net). Lets any MCP
 client (Claude Desktop, Claude Code, Cursor, etc.) manage your Discord server
 listings and ad campaigns through natural language.
 
@@ -22,20 +22,21 @@ Create an API key in your dashboard → **API keys**, then add to your MCP clien
       "command": "tsx",
       "args": ["/path/to/discapedia-mcp/server.ts"],
       "env": {
-        "DISCAPEDIA_API_KEY": "nctk_...",
-        "DISCAPEDIA_BASE_URL": "https://diswork.15.204.158.166.sslip.io"
+        "DISCAPEDIA_API_KEY": "nctk_..."
       }
     }
   }
 }
 ```
 
+`DISCAPEDIA_BASE_URL` is optional — it defaults to `https://discapedia.net`.
+
 ## Tools
 
-**Listings:** `list_servers`, `get_server`, `create_server`, `update_server`,
-`server_analytics`, `server_reviews`, `respond_to_review`
-**Ads:** `list_campaigns`, `get_campaign`, `create_campaign`, `update_campaign`,
-`campaign_analytics`, `get_wallet`, `topup_wallet`
+**Listings:** `list_servers`, `get_server`, `create_server`, `update_server`, `server_analytics`, `server_reviews`, `respond_to_review`
+
+**Ads:** `list_campaigns`, `get_campaign`, `create_campaign`, `update_campaign`, `campaign_analytics`, `get_wallet`, `topup_wallet`
+
 **Other:** `create_report`, `search_directory`, `get_directory_server`, `get_meta`, `whoami`
 
 ## No bump
